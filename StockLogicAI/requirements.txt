@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+pydantic
+python-multipart
+langchain
+langchain-openai
+langchain-community
+langchain-huggingface
+sentence-transformers
+faiss-cpu
+pypdf
+streamlit
+python-dotenv
+sqlalchemy
+pandas
+matplotlib
+reportlab
